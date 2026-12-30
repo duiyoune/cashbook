@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' blob:; script-src 'self' 'unsafe-inline' blob:; font-src data:; connect-src 'self' blob:; img-src 'self' data: blob:; frame-src blob:; worker-src blob:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><title>收支账本 · 工作台</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><main><form><div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7v12h16V7zm0 0 13-4v4m3 4h-6v4h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>工作台</div>
+<h1>收支账本</h1><p>输入访问码，在这台设备上解锁账本。</p>
+<label for="code">访问码</label><input type="password" id="code" autocomplete="off" placeholder="输入你的访问码" required>
+<button type="submit">解锁看板</button><div id="hint" role="status"></div></form></main>
+<section hidden><div class="nav"><span>收支账本</span><button type="button" id="lock">锁定</button></div><iframe title="个人收支看板" sandbox="allow-scripts allow-downloads allow-modals"></iframe></section>
+</body></html>
